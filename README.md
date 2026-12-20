@@ -11,7 +11,6 @@
 ### 👨‍💻 About Me
 
 - 🔭 正在开发 [Pawch Agent](https://github.com/pumu21600-boop/Pawch-Agent)：运行在 Windows 本机的桌面级 AI Agent
-- 📱 折腾 Android Root 模块
 - 🌐 [pawchagent.top](https://pawchagent.top)
 
 ---
@@ -38,12 +37,3 @@
   </picture>
 </p>
 
----
-
-### 🐍 Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pumu21600-boop/pumu21600-boop/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pumu21600-boop/pumu21600-boop/output/snake.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/pumu21600-boop/pumu21600-boop/output/snake.svg" />
-</picture>
