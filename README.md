@@ -24,16 +24,7 @@
 
 ---
 
-### 📊 GitHub Stats
+### 🌐 Pawch Agent 官网
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pumu21600-boop&show_icons=true&locale=cn&hide_border=true&hide=stars&theme=github_dark" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=pumu21600-boop&show_icons=true&locale=cn&hide_border=true&hide=stars" alt="GitHub Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=pumu21600-boop&locale=zh-hans&hide_border=true&theme=github-dark-blue" />
-    <img height="165" src="https://streak-stats.demolab.com?user=pumu21600-boop&locale=zh-hans&hide_border=true" alt="Streak Stats" />
-  </picture>
-</p>
+[![Pawch Agent 官网](https://raw.githubusercontent.com/pumu21600-boop/pumu21600-boop/main/assets/pawchagent-desktop.jpg)](https://pawchagent.top)
 
