@@ -1,10 +1,8 @@
 <div align="center">
 
-<a href="https://github.com/pumu21600-boop"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=4F8BE6&center=true&vCenter=true&width=680&lines=Hi+there+%F0%9F%91%8B%2C+I%27m+pumu21600-boop" alt="Typing SVG" /></a>
+<a href="https://github.com/pumu21600-boop"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=4F8BE6&center=true&vCenter=true&width=480&lines=Hi+there+%F0%9F%91%8B%2C+I%27m+pumu" alt="Typing SVG" /></a>
 
-[![Followers](https://img.shields.io/github/followers/pumu21600-boop?style=flat-square&label=Followers)](https://github.com/pumu21600-boop?tab=followers)
-[![Website](https://img.shields.io/badge/pawchagent.top-4f8be6?style=flat-square&logo=googlechrome&logoColor=white)](https://pawchagent.top)
-[![Release](https://img.shields.io/github/v/release/pumu21600-boop/Pawch-Agent?style=flat-square&label=Release&color=4f8be6)](https://github.com/pumu21600-boop/Pawch-Agent/releases)
+<img src="https://skillicons.dev/icons?i=rust,svelte,ts,js,tauri,windows,bash" alt="Tech Stack" /> <img src="https://cdn.simpleicons.org/android/3DDC84" height="44" alt="Android" />
 
 </div>
 
