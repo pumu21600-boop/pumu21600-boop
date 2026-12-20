@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pumu21600-boop/pumu21600-boop/main/assets/banner.png" width="100%" alt="banner" />
-
 <a href="https://github.com/pumu21600-boop"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=4F8BE6&center=true&vCenter=true&width=680&lines=Hi+there+%F0%9F%91%8B%2C+I%27m+pumu21600-boop" alt="Typing SVG" /></a>
 
 [![Followers](https://img.shields.io/github/followers/pumu21600-boop?style=flat-square&label=Followers)](https://github.com/pumu21600-boop?tab=followers)
@@ -32,8 +30,14 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pumu21600-boop&show_icons=true&locale=cn&theme=transparent&hide_border=true&hide=stars" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=pumu21600-boop&locale=zh-hans&theme=transparent&hide_border=true" alt="Streak Stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pumu21600-boop&show_icons=true&locale=cn&hide_border=true&hide=stars&theme=github_dark" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=pumu21600-boop&show_icons=true&locale=cn&hide_border=true&hide=stars" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=pumu21600-boop&locale=zh-hans&hide_border=true&theme=github-dark-blue" />
+    <img height="165" src="https://streak-stats.demolab.com?user=pumu21600-boop&locale=zh-hans&hide_border=true" alt="Streak Stats" />
+  </picture>
 </p>
 
 ---
