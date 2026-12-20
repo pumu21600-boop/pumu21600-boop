@@ -8,7 +8,7 @@ Windows 桌面 AI Agent · Android Root 模块
 [![Stars](https://img.shields.io/github/stars/pumu21600-boop?style=flat-square&label=Stars)](https://github.com/pumu21600-boop)
 [![Repos](https://img.shields.io/badge/dynamic/json?style=flat-square&label=Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fpumu21600-boop&color=4f8be6)](https://github.com/pumu21600-boop?tab=repositories)
 
-<img src="https://skillicons.dev/icons?i=rust,svelte,ts,js,tauri,android,windows,bash" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=rust,svelte,ts,js,tauri,windows,bash" alt="Tech Stack" /> <img src="https://cdn.simpleicons.org/android/3DDC84" height="44" alt="Android" />
 
 </div>
 
