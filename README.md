@@ -8,23 +8,23 @@
 
 ---
 
-###  About Me
+### 👨‍💻 About Me
 
--  正在开发 [Pawch Agent](https://github.com/pumu21600-boop/Pawch-Agent)：运行在 Windows 本机的桌面级 AI Agent
+- 🔭 正在开发 [Pawch Agent](https://github.com/pumu21600-boop/Pawch-Agent)：运行在 Windows 本机的桌面级 AI Agent
 - 🌐 [pawchagent.top](https://pawchagent.top)
 
 ---
 
-###  Projects
+### 🚀 Projects
 
--  [**Pawch Agent**](https://github.com/pumu21600-boop/Pawch-Agent) — Windows 本地桌面 AI Agent · [官网](https://pawchagent.top)
--  [**ChargeGuard**](https://github.com/pumu21600-boop/ChargeGuard) — 充电限功率解除（Magisk / KernelSU）
--  [**three-act-structure**](https://github.com/pumu21600-boop/three-act-structure) — 三段式按键重映射
--  [**dsh-plugins**](https://github.com/pumu21600-boop/dsh-plugins) — DSH 插件合集（已停更）
+- 🚀 [**Pawch Agent**](https://github.com/pumu21600-boop/Pawch-Agent) — Windows 本地桌面 AI Agent · [官网](https://pawchagent.top)
+- ⚡ [**ChargeGuard**](https://github.com/pumu21600-boop/ChargeGuard) — 充电限功率解除（Magisk / KernelSU）
+- 🎚 [**three-act-structure**](https://github.com/pumu21600-boop/three-act-structure) — 三段式按键重映射
+- 📦 [**dsh-plugins**](https://github.com/pumu21600-boop/dsh-plugins) — DSH 插件合集（已停更）
 
 ---
 
-###  Pawch Agent 官网
+### 🌐 Pawch Agent 官网
 
-[![Pawch Agent 官网](https://raw.githubusercontent.com/pumu21600-boop/pumu21600-boop/main/assets/pawchagent-desktop.jpg)](https://pawchagent.top)
+[![Pawch Agent 官网](https://raw.githubusercontent.com/pumu21600-boop/pumu21600-boop/main/assets/pawchagent.png)](https://pawchagent.top)
 
